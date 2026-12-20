@@ -1,0 +1,6 @@
+fastmcp==1.0
+langchain-mcp-adapters
+langchain-openai
+langgraph
+python-dotenv
+streamlit
